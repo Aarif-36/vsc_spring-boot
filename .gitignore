@@ -1,0 +1,12 @@
+# Create .gitignore file
+cat > .gitignore << EOF
+target/
+*.class
+*.jar
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+*.log
+EOF
